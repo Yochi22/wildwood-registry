@@ -127,9 +127,9 @@ Antes, verifica que el puerto 3001 esté libre (`sudo ss -ltnp | grep 3001`). Si
 
 ### Catálogo de tareas por diagnóstico
 
-Las tareas oficiales están en `shared/task-catalog.json`, agrupadas por diagnóstico (Síncope, Hipoacusia, Ansiedad, Depresión) y traducidas a ES, EN, FR y PT. En el formulario se agregan con un clic por diagnóstico, y el perfil del QR las muestra en el idioma de quien lo consulta. El diagnóstico no se guarda ni se muestra.
+Las tareas oficiales están en `shared/task-catalog.json`, agrupadas por diagnóstico (Síncope, Hipoacusia, Ansiedad, Trastorno de pánico, Depresión) y traducidas a ES, EN, FR y PT. En el formulario se agregan con un clic por diagnóstico, y el perfil del QR las muestra en el idioma de quien lo consulta. El diagnóstico no se guarda ni se muestra.
 
-Para agregar un diagnóstico o una tarea, edita ese archivo y añade entradas con un `id` nuevo; no cambies los `id` existentes, porque los registros ya guardados los usan. Después, actualiza el servidor como de costumbre.
+Para agregar un diagnóstico o una tarea, edita ese archivo y añade entradas con un `id` nuevo; no cambies los `id` existentes, porque los registros ya guardados los usan. Si un diagnóstico comparte tareas con otro, pon solo su `id` (por ejemplo `{ "id": "@anxiety.1" }`) en lugar de copiar el texto. Después, actualiza el servidor como de costumbre.
 
 ### Verificación en dos pasos (2FA)
 

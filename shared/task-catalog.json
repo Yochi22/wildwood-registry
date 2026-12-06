@@ -1,9 +1,14 @@
 {
-  "_info": "Catálogo oficial de tareas por diagnóstico. En la base de datos se guarda la clave (@diagnostico.n) y se muestra traducida. Para agregar tareas, añade entradas nuevas con un id nuevo; no cambies los id existentes.",
+  "_info": "Catálogo oficial de tareas por diagnóstico. En la base de datos se guarda la clave (@diagnostico.n) y se muestra traducida. Para agregar tareas, añade entradas nuevas con un id nuevo; no cambies los id existentes. Un diagnóstico puede reutilizar una tarea de otro poniendo solo su id, por ejemplo { \"id\": \"@anxiety.1\" }.",
   "diagnoses": [
     {
       "id": "syncope",
-      "label": { "es": "Síncope", "en": "Syncope", "fr": "Syncope", "pt": "Síncope" },
+      "label": {
+        "es": "Síncope",
+        "en": "Syncope",
+        "fr": "Syncope",
+        "pt": "Síncope"
+      },
       "tasks": [
         {
           "id": "@syncope.1",
@@ -30,7 +35,12 @@
     },
     {
       "id": "hearing_loss",
-      "label": { "es": "Hipoacusia", "en": "Hearing loss", "fr": "Hypoacousie", "pt": "Hipoacusia" },
+      "label": {
+        "es": "Hipoacusia",
+        "en": "Hearing loss",
+        "fr": "Hypoacousie",
+        "pt": "Hipoacusia"
+      },
       "tasks": [
         {
           "id": "@hearing_loss.1",
@@ -57,41 +67,74 @@
     },
     {
       "id": "anxiety",
-      "label": { "es": "Ansiedad", "en": "Anxiety", "fr": "Anxiété", "pt": "Ansiedade" },
+      "label": {
+        "es": "Ansiedad",
+        "en": "Anxiety",
+        "fr": "Anxiété",
+        "pt": "Ansiedade"
+      },
       "tasks": [
         {
           "id": "@anxiety.1",
           "es": "Detectar cambios en la respiración, ritmo cardíaco y/u otros indicadores físicos de ansiedad o pánico.",
-          "en": "Detect changes in breathing, heart rate and/or other physical indicators of anxiety or panic.",
+          "en": "Detect changes in breathing, heart rate, and/or other physical indicators of anxiety or panic.",
           "fr": "Détecter les changements de respiration, de rythme cardiaque et/ou d’autres signes physiques d’anxiété ou de panique.",
           "pt": "Detectar alterações na respiração, frequência cardíaca e/ou outros indicadores físicos de ansiedade ou pânico."
         },
         {
           "id": "@anxiety.2",
           "es": "Acercarse a su dueño y hacer contacto físico para alertar sobre los síntomas tempranos de ansiedad o pánico.",
-          "en": "Approach the owner and make physical contact to alert them to the early symptoms of anxiety or panic.",
+          "en": "Approach handler and make physical contact to alert about early symptoms of anxiety or panic.",
           "fr": "S’approcher de son maître et établir un contact physique pour l’alerter des premiers symptômes d’anxiété ou de panique.",
           "pt": "Aproximar-se do tutor e fazer contato físico para alertar sobre os sintomas iniciais de ansiedade ou pânico."
         },
         {
           "id": "@anxiety.3",
           "es": "En caso de un episodio de ansiedad o ataque de pánico, aplicar presión corporal controlada para inducir calma y reducir los síntomas.",
-          "en": "During an anxiety episode or panic attack, apply controlled body pressure to induce calm and reduce symptoms.",
+          "en": "In case of an anxiety episode or panic attack, apply controlled body pressure to induce calm and reduce symptoms.",
           "fr": "Lors d’un épisode d’anxiété ou d’une crise de panique, exercer une pression corporelle contrôlée pour apaiser et réduire les symptômes.",
           "pt": "Em caso de episódio de ansiedade ou ataque de pânico, aplicar pressão corporal controlada para induzir calma e reduzir os sintomas."
         },
         {
           "id": "@anxiety.4",
           "es": "Mantenerse junto a su dueño, proporcionando apoyo constante hasta que los síntomas disminuyan.",
-          "en": "Stay by the owner’s side, providing constant support until the symptoms subside.",
+          "en": "Stay with handler, providing constant support until symptoms subside.",
           "fr": "Rester aux côtés de son maître en lui apportant un soutien constant jusqu’à ce que les symptômes diminuent.",
           "pt": "Permanecer junto ao tutor, oferecendo apoio constante até que os sintomas diminuam."
         }
       ]
     },
     {
+      "id": "panic_disorder",
+      "label": {
+        "es": "Trastorno de pánico",
+        "en": "Panic disorder",
+        "fr": "Trouble panique",
+        "pt": "Transtorno do pânico"
+      },
+      "tasks": [
+        {
+          "id": "@anxiety.1"
+        },
+        {
+          "id": "@anxiety.2"
+        },
+        {
+          "id": "@anxiety.3"
+        },
+        {
+          "id": "@anxiety.4"
+        }
+      ]
+    },
+    {
       "id": "depression",
-      "label": { "es": "Depresión", "en": "Depression", "fr": "Dépression", "pt": "Depressão" },
+      "label": {
+        "es": "Depresión",
+        "en": "Depression",
+        "fr": "Dépression",
+        "pt": "Depressão"
+      },
       "tasks": [
         {
           "id": "@depression.1",

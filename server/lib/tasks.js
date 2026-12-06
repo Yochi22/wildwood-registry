@@ -3,7 +3,7 @@ import path from 'node:path';
 import { ROOT } from '../config.js';
 
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'shared', 'task-catalog.json'), 'utf8'));
-const byId = new Map(catalog.diagnoses.flatMap((d) => d.tasks.map((t) => [t.id, t])));
+const byId = new Map(catalog.diagnoses.flatMap((d) => d.tasks.filter((t) => t.es).map((t) => [t.id, t])));
 
 /** Las tareas del catálogo se guardan como «@diagnostico.n»; el resto es texto libre. */
 export const isCatalogTask = (s) => typeof s === 'string' && s.startsWith('@');
